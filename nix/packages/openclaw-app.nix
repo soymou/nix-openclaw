@@ -10,7 +10,7 @@ stdenvNoCC.mkDerivation {
 
   src = fetchzip {
     url = "https://github.com/openclaw/openclaw/releases/download/v2026.2.23/OpenClaw-2026.2.23.zip";
-    hash = "sha256AAAAAAAAAAAAAAAAAAAAAAAa";
+    hash = "sha256-qxMYho+mHj9IUBAwyYeOieBzVz9HPgBSj8It8ideGOM=";
     stripRoot = false;
   };
 
